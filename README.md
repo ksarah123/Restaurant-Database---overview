@@ -1,8 +1,8 @@
-# Yummy – Restaurant Delivery Database
+# Restaurant Delivery Database
 
 ## Project Overview
 
-Yummy is a restaurant delivery database system developed as part of the Databases course at the Technion in 2025-2026.
+This project is a restaurant delivery database system developed as part of the Databases course at the Technion in 2025-2026.
 
 The project focuses on designing and implementing a relational database for a restaurant delivery service. It provides database operations for managing customers, orders, dishes, ratings, and order contents, alongside queries for analyzing customer activity, dish performance, and business data.
 
